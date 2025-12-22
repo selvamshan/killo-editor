@@ -1,7 +1,7 @@
 use crossterm::event::KeyEvent;
 use crossterm::event::{Event::Key, read};
 
-use crate::error::*;
+use crate::output::die;
 
 pub fn editor_read_key() -> Result<KeyEvent, ()> {
     loop {
